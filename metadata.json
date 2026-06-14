@@ -1,0 +1,6 @@
+{
+  "name": "Digital Mythos Landing Page",
+  "description": "A high-impact landing page featuring a bold hero section and an interactive service questionnaire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
